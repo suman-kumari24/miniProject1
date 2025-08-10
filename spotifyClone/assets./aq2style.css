@@ -1,0 +1,32 @@
+#maintopic{
+    color: blue;
+}
+*{
+    text-align: center;
+    font-family: Georgia;
+}
+div {
+    background-color: purple;
+    color: azure;
+}
+.para {
+    background-color: cornflowerblue;
+    color: white;
+}
+div button:hover {
+background-color: yellow;
+color: blue;
+}
+.para{
+    background-color: cornflowerblue;
+    color: white;
+}
+h1::first-letter{
+    color: red;
+}
+p:nth-of-type(2n+1){
+    background-color: yellow;
+}
+#yes:hover{
+color: green;
+}
